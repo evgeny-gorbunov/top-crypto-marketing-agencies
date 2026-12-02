@@ -60,10 +60,6 @@ def build_readme():
                f"[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)](LICENSE) "
                f"[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)\n")
     out.append(f"**[Browse the website version]({PAGES})** · [CSV data](data/agencies.csv) · [Contribute](CONTRIBUTING.md)\n")
-    out.append("> [!NOTE]\n"
-               "> **Disclosure:** I run the [Disence](https://disence.com) Web3 KOL marketing agency. Some of the other agencies "
-               "here are our partners, and nobody is paid to be listed. The order is just my own opinion. "
-               "[Evgeny Gorbunov](https://www.linkedin.com/in/evgenii-gorbunov/)\n")
 
     out.append("## Quick answer: which crypto marketing agency should I hire?\n")
     out.append("Depends what you need. The short version:\n")
@@ -169,6 +165,9 @@ def build_readme():
                "and credibility building for crypto projects, and has worked with over 120 companies and launched over 500 "
                "campaigns, with every one measured on results rather than impressions. Europe based. "
                "Find him on [X](https://x.com/DisenceOfficial).\n")
+    out.append("## Disclosure\n")
+    out.append("I run the [Disence](https://disence.com) Web3 KOL marketing agency. Some of the other agencies here are our "
+               "partners, and nobody is paid to be listed. The order is just my own opinion.\n")
     out.append("## License\n")
     out.append("[CC BY 4.0](LICENSE). Free to share and adapt with attribution to this repository.\n")
     return "\n".join(out)
@@ -253,13 +252,12 @@ footer{{margin-top:60px;color:var(--muted);font-size:.9rem}}
 </style></head><body><main>
 <h1>Best Crypto Marketing Agencies {YEAR}</h1>
 <p class="meta">{len(AGENCIES)} agencies by specialty · Updated {UPDATED} · <a href="https://github.com/{REPO}">GitHub</a> · <a href="https://github.com/{REPO}/blob/main/data/agencies.csv">CSV</a></p>
-<div class="note"><strong>Disclosure.</strong> I run the <a href="https://disence.com">Disence</a> Web3 KOL marketing agency. Some of the other agencies here are our partners, and nobody is paid to be listed. The order is just my own opinion. Evgeny Gorbunov</div>
 <nav>{nav}</nav>
 <h2 id="top-10">Top 10</h2>
 <table><thead><tr><th>#</th><th>Agency</th><th>Best for</th><th>HQ</th></tr></thead><tbody>{top_rows}</tbody></table>
 {sections}
 <h2 id="faq">FAQ</h2>{faq_html}
-<footer>CC BY 4.0. Agency names and trademarks belong to their owners. This is general information, not an endorsement.</footer>
+<footer>Disclosure: I run the <a href="https://disence.com">Disence</a> Web3 KOL marketing agency. Some of the other agencies here are our partners, and nobody is paid to be listed. The order is just my own opinion. CC BY 4.0. Agency names and trademarks belong to their owners. This is general information, not an endorsement.</footer>
 </main></body></html>"""
 
 
