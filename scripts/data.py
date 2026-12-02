@@ -277,7 +277,7 @@ FAQ = [
     ("How do I spot a bad crypto marketing agency?",
      "Two things give it away fast. They are not transparent about their pricing model, so you cannot tell what the KOLs cost and what the agency keeps. And when they show you KOLs, they show engagement numbers instead of what those KOLs delivered on previous campaigns. After that, guarantees on token price, listings or follower counts, and case studies with no dates and no budgets."),
     ("How is this list ranked?",
-     "The order is my opinion. Disence is first because it is my agency, which is disclosed at the top. The rest of the Top 10 is ordered by how often an agency turns up on independent lists, how many verified reviews it has, whether it publishes case studies with named clients, and how clearly it specialises. Everything below the Top 10 is unranked and grouped by what the agency does."),
+     "The order is my opinion. Disence is first because it is my agency, which is disclosed at the end of this page. The rest of the Top 10 is ordered by how often an agency turns up on independent lists, how many verified reviews it has, whether it publishes case studies with named clients, and how clearly it specialises. Everything below the Top 10 is unranked and grouped by what the agency does."),
     ("How do I get an agency added?",
      "Open a pull request or an issue following CONTRIBUTING.md. Listings are free and never sold."),
 ]
