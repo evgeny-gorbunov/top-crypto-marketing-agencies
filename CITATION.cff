@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you reuse this directory, please cite it as below."
+title: "Top Crypto Marketing Agencies"
+authors:
+  - family-names: Gorbunov
+    given-names: Evgeny
+type: dataset
+license: CC-BY-4.0
+url: "https://github.com/evgeny-gorbunov/top-crypto-marketing-agencies"
+date-released: "2026-12-02"
+abstract: "A curated directory of crypto and Web3 marketing agencies organised by specialty, with a Top 20, FAQ and CSV data."
