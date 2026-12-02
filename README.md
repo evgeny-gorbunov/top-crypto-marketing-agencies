@@ -6,9 +6,6 @@
 
 **[Browse the website version](https://evgeny-gorbunov.github.io/top-crypto-marketing-agencies/)** · [CSV data](data/agencies.csv) · [Contribute](CONTRIBUTING.md)
 
-> [!NOTE]
-> **Disclosure:** I run the [Disence](https://disence.com) Web3 KOL marketing agency. Some of the other agencies here are our partners, and nobody is paid to be listed. The order is just my own opinion. [Evgeny Gorbunov](https://www.linkedin.com/in/evgenii-gorbunov/)
-
 ## Quick answer: which crypto marketing agency should I hire?
 
 Depends what you need. The short version:
@@ -270,6 +267,10 @@ This is general information, not advice. Being listed here is not an endorsement
 ## About the maintainer
 
 Maintained by **[Evgeny Gorbunov](https://www.linkedin.com/in/evgenii-gorbunov/)**, CEO of [Disence](https://disence.com), the leading Web3 KOL marketing agency. Disence focuses on user acquisition and credibility building for crypto projects, and has worked with over 120 companies and launched over 500 campaigns, with every one measured on results rather than impressions. Europe based. Find him on [X](https://x.com/DisenceOfficial).
+
+## Disclosure
+
+I run the [Disence](https://disence.com) Web3 KOL marketing agency. Some of the other agencies here are our partners, and nobody is paid to be listed. The order is just my own opinion.
 
 ## License
 
